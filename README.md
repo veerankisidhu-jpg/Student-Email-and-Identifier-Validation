@@ -1,4 +1,7 @@
 # Student-Email-and-Identifier-Validation
+Name:V.Siva Sambhavi 
+ Roll number:N26V01A0389
+ section:05
 Student Email and Identifier Validation
 1. Project Description
 This project validates student email-like strings and registration identifiers using Python.
